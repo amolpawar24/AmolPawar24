@@ -365,11 +365,11 @@ focus on **AI-powered applications**.
 <div align="center">
 
 <img src="https://img.shields.io/badge/TypeScript-29.3%25-247bff?style=flat-square" alt="TypeScript" />
-<img src="https://img.shields.io/badge/SCSS-25.6%25-247bff?style=flat-square" alt="SCSS" />
+<img src="https://img.shields.io/badge/SCSS-25.5%25-247bff?style=flat-square" alt="SCSS" />
 <img src="https://img.shields.io/badge/HTML-20.9%25-247bff?style=flat-square" alt="HTML" />
 <img src="https://img.shields.io/badge/JavaScript-13.3%25-247bff?style=flat-square" alt="JavaScript" />
-<img src="https://img.shields.io/badge/CSS-8.4%25-247bff?style=flat-square" alt="CSS" />
-<img src="https://img.shields.io/badge/Python-0.9%25-247bff?style=flat-square" alt="Python" />
+<img src="https://img.shields.io/badge/CSS-8.3%25-247bff?style=flat-square" alt="CSS" />
+<img src="https://img.shields.io/badge/Python-1.1%25-247bff?style=flat-square" alt="Python" />
 
 </div>
 
@@ -389,7 +389,7 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><strong>SCSS</strong></td>
-<td align="right"><strong>25.6%</strong></td>
+<td align="right"><strong>25.5%</strong></td>
 </tr>
 
 <tr>
@@ -404,12 +404,12 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><strong>CSS</strong></td>
-<td align="right"><strong>8.4%</strong></td>
+<td align="right"><strong>8.3%</strong></td>
 </tr>
 
 <tr>
 <td><strong>Python</strong></td>
-<td align="right"><strong>0.9%</strong></td>
+<td align="right"><strong>1.1%</strong></td>
 </tr>
 
 </table>
@@ -427,9 +427,15 @@ focus on **AI-powered applications**.
 </tr>
 
 <tr>
+<td><a href="https://github.com/amolpawar24/ProjectFlow"><strong>ProjectFlow</strong></a></td>
+<td align="center"><sub>CSS</sub></td>
+<td align="right"><sub>8 hrs ago</sub></td>
+</tr>
+
+<tr>
 <td><a href="https://github.com/amolpawar24/Python"><strong>Python</strong></a></td>
 <td align="center"><sub>Python</sub></td>
-<td align="right"><sub>35 mins ago</sub></td>
+<td align="right"><sub>1 day ago</sub></td>
 </tr>
 
 <tr>
@@ -441,25 +447,19 @@ focus on **AI-powered applications**.
 <tr>
 <td><a href="https://github.com/amolpawar24/JavaScript"><strong>JavaScript</strong></a></td>
 <td align="center"><sub>HTML</sub></td>
-<td align="right"><sub>3 days ago</sub></td>
+<td align="right"><sub>5 days ago</sub></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/amolpawar24/React-Native"><strong>React-Native</strong></a></td>
 <td align="center"><sub>JavaScript</sub></td>
-<td align="right"><sub>4 days ago</sub></td>
+<td align="right"><sub>6 days ago</sub></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/amolpawar24/Amol-Portfolio"><strong>Amol-Portfolio</strong></a></td>
 <td align="center"><sub>SCSS</sub></td>
-<td align="right"><sub>5 days ago</sub></td>
-</tr>
-
-<tr>
-<td><a href="https://github.com/amolpawar24/ProjectFlow"><strong>ProjectFlow</strong></a></td>
-<td align="center"><sub>CSS</sub></td>
-<td align="right"><sub>10 days ago</sub></td>
+<td align="right"><sub>7 days ago</sub></td>
 </tr>
 
 </table>
@@ -470,7 +470,7 @@ focus on **AI-powered applications**.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Total%20Commits-2385-247bff?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Total%20Commits-2420-247bff?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/Repositories-32-3b8bff?style=for-the-badge&logo=github&logoColor=white" />
 
 </div>
@@ -491,7 +491,7 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><a href="https://github.com/amolpawar24/AmolPawar24"><strong>AmolPawar24</strong></a></td>
-<td align="right">243</td>
+<td align="right">244</td>
 </tr>
 
 <tr>
@@ -520,18 +520,18 @@ focus on **AI-powered applications**.
 </tr>
 
 <tr>
+<td><a href="https://github.com/amolpawar24/Python"><strong>Python</strong></a></td>
+<td align="right">130</td>
+</tr>
+
+<tr>
 <td><a href="https://github.com/amolpawar24/Portfolio-5"><strong>Portfolio-5</strong></a></td>
 <td align="right">114</td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/amolpawar24/ProjectFlow"><strong>ProjectFlow</strong></a></td>
-<td align="right">99</td>
-</tr>
-
-<tr>
-<td><a href="https://github.com/amolpawar24/Python"><strong>Python</strong></a></td>
-<td align="right">98</td>
+<td align="right">101</td>
 </tr>
 
 <tr>
@@ -646,7 +646,7 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><strong>Total</strong></td>
-<td align="right"><strong>2385</strong></td>
+<td align="right"><strong>2420</strong></td>
 </tr>
 
 </table>
@@ -655,7 +655,7 @@ focus on **AI-powered applications**.
 
 <div align="center">
 
-<sub>🕐 Last updated: 30 Nov 2026, 12:21 pm IST</sub>
+<sub>🕐 Last updated: 1 Dec 2026, 8:24 pm IST</sub>
 
 <br>
 
