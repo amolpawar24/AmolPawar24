@@ -239,7 +239,7 @@ focus on **AI-powered applications**.
 <tr>
 
 <td align="center">
-<strong>📦 32</strong>
+<strong>📦 35</strong>
 <br>
 <sub>Repositories</sub>
 </td>
@@ -366,9 +366,9 @@ focus on **AI-powered applications**.
 
 <img src="https://img.shields.io/badge/TypeScript-29.3%25-247bff?style=flat-square" alt="TypeScript" />
 <img src="https://img.shields.io/badge/SCSS-25.5%25-247bff?style=flat-square" alt="SCSS" />
-<img src="https://img.shields.io/badge/HTML-20.9%25-247bff?style=flat-square" alt="HTML" />
+<img src="https://img.shields.io/badge/HTML-20.8%25-247bff?style=flat-square" alt="HTML" />
 <img src="https://img.shields.io/badge/JavaScript-13.3%25-247bff?style=flat-square" alt="JavaScript" />
-<img src="https://img.shields.io/badge/CSS-8.3%25-247bff?style=flat-square" alt="CSS" />
+<img src="https://img.shields.io/badge/CSS-8.4%25-247bff?style=flat-square" alt="CSS" />
 <img src="https://img.shields.io/badge/Python-1.1%25-247bff?style=flat-square" alt="Python" />
 
 </div>
@@ -394,7 +394,7 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><strong>HTML</strong></td>
-<td align="right"><strong>20.9%</strong></td>
+<td align="right"><strong>20.8%</strong></td>
 </tr>
 
 <tr>
@@ -404,7 +404,7 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><strong>CSS</strong></td>
-<td align="right"><strong>8.3%</strong></td>
+<td align="right"><strong>8.4%</strong></td>
 </tr>
 
 <tr>
@@ -427,7 +427,19 @@ focus on **AI-powered applications**.
 </tr>
 
 <tr>
-<td><a href="https://github.com/amolpawar24/ProjectFlow"><strong>ProjectFlow</strong></a></td>
+<td><a href="https://github.com/amolpawar24/Workvault-Backend"><strong>Workvault-Backend</strong></a></td>
+<td align="center"><sub>—</sub></td>
+<td align="right"><sub>7 hrs ago</sub></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/amolpawar24/FastAPI"><strong>FastAPI</strong></a></td>
+<td align="center"><sub>—</sub></td>
+<td align="right"><sub>8 hrs ago</sub></td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/amolpawar24/WorkVault"><strong>WorkVault</strong></a></td>
 <td align="center"><sub>CSS</sub></td>
 <td align="right"><sub>8 hrs ago</sub></td>
 </tr>
@@ -435,7 +447,7 @@ focus on **AI-powered applications**.
 <tr>
 <td><a href="https://github.com/amolpawar24/Python"><strong>Python</strong></a></td>
 <td align="center"><sub>Python</sub></td>
-<td align="right"><sub>1 day ago</sub></td>
+<td align="right"><sub>15 hrs ago</sub></td>
 </tr>
 
 <tr>
@@ -445,21 +457,9 @@ focus on **AI-powered applications**.
 </tr>
 
 <tr>
-<td><a href="https://github.com/amolpawar24/JavaScript"><strong>JavaScript</strong></a></td>
-<td align="center"><sub>HTML</sub></td>
-<td align="right"><sub>5 days ago</sub></td>
-</tr>
-
-<tr>
-<td><a href="https://github.com/amolpawar24/React-Native"><strong>React-Native</strong></a></td>
-<td align="center"><sub>JavaScript</sub></td>
-<td align="right"><sub>6 days ago</sub></td>
-</tr>
-
-<tr>
-<td><a href="https://github.com/amolpawar24/Amol-Portfolio"><strong>Amol-Portfolio</strong></a></td>
-<td align="center"><sub>SCSS</sub></td>
-<td align="right"><sub>7 days ago</sub></td>
+<td><a href="https://github.com/amolpawar24/ProjectFlow"><strong>ProjectFlow</strong></a></td>
+<td align="center"><sub>CSS</sub></td>
+<td align="right"><sub>1 day ago</sub></td>
 </tr>
 
 </table>
@@ -470,8 +470,8 @@ focus on **AI-powered applications**.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Total%20Commits-2420-247bff?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/Repositories-32-3b8bff?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Total%20Commits-2445-247bff?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Repositories-35-3b8bff?style=for-the-badge&logo=github&logoColor=white" />
 
 </div>
 
@@ -491,7 +491,7 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><a href="https://github.com/amolpawar24/AmolPawar24"><strong>AmolPawar24</strong></a></td>
-<td align="right">244</td>
+<td align="right">245</td>
 </tr>
 
 <tr>
@@ -521,7 +521,7 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><a href="https://github.com/amolpawar24/Python"><strong>Python</strong></a></td>
-<td align="right">130</td>
+<td align="right">131</td>
 </tr>
 
 <tr>
@@ -590,6 +590,16 @@ focus on **AI-powered applications**.
 </tr>
 
 <tr>
+<td><a href="https://github.com/amolpawar24/WorkVault"><strong>WorkVault</strong></a></td>
+<td align="right">12</td>
+</tr>
+
+<tr>
+<td><a href="https://github.com/amolpawar24/Workvault-Backend"><strong>Workvault-Backend</strong></a></td>
+<td align="right">9</td>
+</tr>
+
+<tr>
 <td><a href="https://github.com/amolpawar24/BPL-Official"><strong>BPL-Official</strong></a></td>
 <td align="right">8</td>
 </tr>
@@ -635,6 +645,11 @@ focus on **AI-powered applications**.
 </tr>
 
 <tr>
+<td><a href="https://github.com/amolpawar24/FastAPI"><strong>FastAPI</strong></a></td>
+<td align="right">2</td>
+</tr>
+
+<tr>
 <td><a href="https://github.com/amolpawar24/Data-Structures"><strong>Data-Structures</strong></a></td>
 <td align="right">1</td>
 </tr>
@@ -646,7 +661,7 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><strong>Total</strong></td>
-<td align="right"><strong>2420</strong></td>
+<td align="right"><strong>2445</strong></td>
 </tr>
 
 </table>
@@ -655,7 +670,7 @@ focus on **AI-powered applications**.
 
 <div align="center">
 
-<sub>🕐 Last updated: 1 Dec 2026, 8:24 pm IST</sub>
+<sub>🕐 Last updated: 3 Dec 2026, 2:07 am IST</sub>
 
 <br>
 
