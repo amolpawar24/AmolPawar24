@@ -364,11 +364,11 @@ focus on **AI-powered applications**.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/TypeScript-29.1%25-247bff?style=flat-square" alt="TypeScript" />
-<img src="https://img.shields.io/badge/SCSS-25.3%25-247bff?style=flat-square" alt="SCSS" />
-<img src="https://img.shields.io/badge/HTML-21.5%25-247bff?style=flat-square" alt="HTML" />
+<img src="https://img.shields.io/badge/TypeScript-28.7%25-247bff?style=flat-square" alt="TypeScript" />
+<img src="https://img.shields.io/badge/SCSS-24.9%25-247bff?style=flat-square" alt="SCSS" />
+<img src="https://img.shields.io/badge/HTML-22.4%25-247bff?style=flat-square" alt="HTML" />
 <img src="https://img.shields.io/badge/JavaScript-13.1%25-247bff?style=flat-square" alt="JavaScript" />
-<img src="https://img.shields.io/badge/CSS-8.4%25-247bff?style=flat-square" alt="CSS" />
+<img src="https://img.shields.io/badge/CSS-8.3%25-247bff?style=flat-square" alt="CSS" />
 <img src="https://img.shields.io/badge/Python-1.1%25-247bff?style=flat-square" alt="Python" />
 
 </div>
@@ -384,17 +384,17 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><strong>TypeScript</strong></td>
-<td align="right"><strong>29.1%</strong></td>
+<td align="right"><strong>28.7%</strong></td>
 </tr>
 
 <tr>
 <td><strong>SCSS</strong></td>
-<td align="right"><strong>25.3%</strong></td>
+<td align="right"><strong>24.9%</strong></td>
 </tr>
 
 <tr>
 <td><strong>HTML</strong></td>
-<td align="right"><strong>21.5%</strong></td>
+<td align="right"><strong>22.4%</strong></td>
 </tr>
 
 <tr>
@@ -404,7 +404,7 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><strong>CSS</strong></td>
-<td align="right"><strong>8.4%</strong></td>
+<td align="right"><strong>8.3%</strong></td>
 </tr>
 
 <tr>
@@ -427,8 +427,8 @@ focus on **AI-powered applications**.
 </tr>
 
 <tr>
-<td><a href="https://github.com/amolpawar24/Python"><strong>Python</strong></a></td>
-<td align="center"><sub>Python</sub></td>
+<td><a href="https://github.com/amolpawar24/JavaScript"><strong>JavaScript</strong></a></td>
+<td align="center"><sub>HTML</sub></td>
 <td align="right"><sub>5 hrs ago</sub></td>
 </tr>
 
@@ -439,27 +439,27 @@ focus on **AI-powered applications**.
 </tr>
 
 <tr>
-<td><a href="https://github.com/amolpawar24/JavaScript"><strong>JavaScript</strong></a></td>
-<td align="center"><sub>HTML</sub></td>
-<td align="right"><sub>2 days ago</sub></td>
+<td><a href="https://github.com/amolpawar24/Python"><strong>Python</strong></a></td>
+<td align="center"><sub>Python</sub></td>
+<td align="right"><sub>1 day ago</sub></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/amolpawar24/Workvault-Backend"><strong>Workvault-Backend</strong></a></td>
 <td align="center"><sub>—</sub></td>
-<td align="right"><sub>8 days ago</sub></td>
+<td align="right"><sub>9 days ago</sub></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/amolpawar24/FastAPI"><strong>FastAPI</strong></a></td>
 <td align="center"><sub>—</sub></td>
-<td align="right"><sub>8 days ago</sub></td>
+<td align="right"><sub>9 days ago</sub></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/amolpawar24/WorkVault"><strong>WorkVault</strong></a></td>
 <td align="center"><sub>CSS</sub></td>
-<td align="right"><sub>8 days ago</sub></td>
+<td align="right"><sub>9 days ago</sub></td>
 </tr>
 
 </table>
@@ -470,7 +470,7 @@ focus on **AI-powered applications**.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Total%20Commits-2479-247bff?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Total%20Commits-2523-247bff?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/Repositories-35-3b8bff?style=for-the-badge&logo=github&logoColor=white" />
 
 </div>
@@ -491,12 +491,12 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><a href="https://github.com/amolpawar24/JavaScript"><strong>JavaScript</strong></a></td>
-<td align="right">264</td>
+<td align="right">307</td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/amolpawar24/AmolPawar24"><strong>AmolPawar24</strong></a></td>
-<td align="right">252</td>
+<td align="right">253</td>
 </tr>
 
 <tr>
@@ -661,7 +661,7 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><strong>Total</strong></td>
-<td align="right"><strong>2479</strong></td>
+<td align="right"><strong>2523</strong></td>
 </tr>
 
 </table>
@@ -670,7 +670,7 @@ focus on **AI-powered applications**.
 
 <div align="center">
 
-<sub>🕐 Last updated: 10 Dec 2026, 7:02 pm IST</sub>
+<sub>🕐 Last updated: 11 Dec 2026, 7:34 pm IST</sub>
 
 <br>
 
