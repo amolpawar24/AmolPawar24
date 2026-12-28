@@ -367,7 +367,7 @@ focus on **AI-powered applications**.
 <img src="https://img.shields.io/badge/TypeScript-29.2%25-247bff?style=flat-square" alt="TypeScript" />
 <img src="https://img.shields.io/badge/SCSS-24.0%25-247bff?style=flat-square" alt="SCSS" />
 <img src="https://img.shields.io/badge/HTML-23.1%25-247bff?style=flat-square" alt="HTML" />
-<img src="https://img.shields.io/badge/JavaScript-13.2%25-247bff?style=flat-square" alt="JavaScript" />
+<img src="https://img.shields.io/badge/JavaScript-13.4%25-247bff?style=flat-square" alt="JavaScript" />
 <img src="https://img.shields.io/badge/CSS-7.9%25-247bff?style=flat-square" alt="CSS" />
 <img src="https://img.shields.io/badge/Python-1.0%25-247bff?style=flat-square" alt="Python" />
 
@@ -399,7 +399,7 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><strong>JavaScript</strong></td>
-<td align="right"><strong>13.2%</strong></td>
+<td align="right"><strong>13.4%</strong></td>
 </tr>
 
 <tr>
@@ -429,7 +429,7 @@ focus on **AI-powered applications**.
 <tr>
 <td><a href="https://github.com/amolpawar24/NodeJS"><strong>NodeJS</strong></a></td>
 <td align="center"><sub>JavaScript</sub></td>
-<td align="right"><sub>15 hrs ago</sub></td>
+<td align="right"><sub>16 hrs ago</sub></td>
 </tr>
 
 <tr>
@@ -441,25 +441,25 @@ focus on **AI-powered applications**.
 <tr>
 <td><a href="https://github.com/amolpawar24/SQL"><strong>SQL</strong></a></td>
 <td align="center"><sub>—</sub></td>
-<td align="right"><sub>1 day ago</sub></td>
+<td align="right"><sub>2 days ago</sub></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/amolpawar24/ReactJs"><strong>ReactJs</strong></a></td>
 <td align="center"><sub>JavaScript</sub></td>
-<td align="right"><sub>3 days ago</sub></td>
+<td align="right"><sub>4 days ago</sub></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/amolpawar24/JavaScript"><strong>JavaScript</strong></a></td>
 <td align="center"><sub>HTML</sub></td>
-<td align="right"><sub>4 days ago</sub></td>
+<td align="right"><sub>5 days ago</sub></td>
 </tr>
 
 <tr>
 <td><a href="https://github.com/amolpawar24/Python"><strong>Python</strong></a></td>
 <td align="center"><sub>Python</sub></td>
-<td align="right"><sub>6 days ago</sub></td>
+<td align="right"><sub>7 days ago</sub></td>
 </tr>
 
 </table>
@@ -470,7 +470,7 @@ focus on **AI-powered applications**.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Total%20Commits-2718-247bff?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Total%20Commits-2745-247bff?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/Repositories-40-3b8bff?style=for-the-badge&logo=github&logoColor=white" />
 
 </div>
@@ -496,7 +496,7 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><a href="https://github.com/amolpawar24/AmolPawar24"><strong>AmolPawar24</strong></a></td>
-<td align="right">269</td>
+<td align="right">271</td>
 </tr>
 
 <tr>
@@ -550,6 +550,11 @@ focus on **AI-powered applications**.
 </tr>
 
 <tr>
+<td><a href="https://github.com/amolpawar24/NodeJS"><strong>NodeJS</strong></a></td>
+<td align="right">61</td>
+</tr>
+
+<tr>
 <td><a href="https://github.com/amolpawar24/BPL-Hub"><strong>BPL-Hub</strong></a></td>
 <td align="right">43</td>
 </tr>
@@ -561,11 +566,6 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><a href="https://github.com/amolpawar24/jQuery"><strong>jQuery</strong></a></td>
-<td align="right">36</td>
-</tr>
-
-<tr>
-<td><a href="https://github.com/amolpawar24/NodeJS"><strong>NodeJS</strong></a></td>
 <td align="right">36</td>
 </tr>
 
@@ -686,7 +686,7 @@ focus on **AI-powered applications**.
 
 <tr>
 <td><strong>Total</strong></td>
-<td align="right"><strong>2718</strong></td>
+<td align="right"><strong>2745</strong></td>
 </tr>
 
 </table>
@@ -695,7 +695,7 @@ focus on **AI-powered applications**.
 
 <div align="center">
 
-<sub>🕐 Last updated: 27 Dec 2026, 10:17 am IST</sub>
+<sub>🕐 Last updated: 28 Dec 2026, 10:44 am IST</sub>
 
 <br>
 
